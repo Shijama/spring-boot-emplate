@@ -4,6 +4,9 @@ import com.baomidou.mybatisplus.annotation.*;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
+import lombok.experimental.Accessors;
+import org.dromara.easyes.annotation.IndexId;
+import org.dromara.easyes.annotation.IndexName;
 
 import java.io.Serializable;
 import java.time.LocalDateTime;
@@ -17,6 +20,7 @@ import java.time.LocalDateTime;
 @AllArgsConstructor
 @NoArgsConstructor
 @TableName(value = "t_user")
+@Accessors(chain = true)
 public class User implements Serializable {
 
     /**
@@ -74,7 +78,7 @@ public class User implements Serializable {
     @TableLogic
     private Integer isDeleted;
 
-    private static final long serialVersionUID = 1L;
+    private static final long serialVersionUID = -5943787044496569074L;
 
     public static final String COL_USER_ID = "user_id";
 
