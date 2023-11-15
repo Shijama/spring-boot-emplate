@@ -1,7 +1,7 @@
 package top.sharehome.springbootinittemplate.utils.redisson.function;
 
 /**
- * 空参空返回值的函数式接口
+ * 分布式锁中所用到的函数式接口
  *
  * @author AntonyCheng
  */
