@@ -11,6 +11,8 @@ import top.sharehome.springbootinittemplate.aop.normal.executionAop.service.Exec
 @Service
 public class ExecutionServiceImpl implements ExecutionService {
 
+    public static String demoStatic = "demoStatic";
+
     @Override
     public void doMethod1() {
         System.out.println("DemoServiceImpl.doMethod1()");
