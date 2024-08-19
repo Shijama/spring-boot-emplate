@@ -6,7 +6,7 @@ import java.util.concurrent.TimeUnit;
 /**
  * 需要请求幂等的方法注解
  *
- * @author Lion Li
+ * @author AntonyCheng
  */
 @Inherited
 @Target(ElementType.METHOD)
@@ -15,9 +15,9 @@ import java.util.concurrent.TimeUnit;
 public @interface Idempotent {
 
     /**
-     * 接口幂等请求时间（默认3000毫秒）
+     * 接口幂等请求时间（默认1000毫秒）
      */
-    int time() default 3000;
+    int time() default 1000;
 
     /**
      * 时间单位（默认毫秒）
