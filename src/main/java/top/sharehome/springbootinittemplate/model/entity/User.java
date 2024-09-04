@@ -91,9 +91,9 @@ public class User implements Serializable {
     /**
      * 逻辑删除（0表示未删除，1表示已删除）
      */
-    @TableField(value = "is_deleted", fill = FieldFill.INSERT)
+    @TableField(value = "del_flag", fill = FieldFill.INSERT)
     @TableLogic
-    private Integer isDeleted;
+    private Integer delFlag;
 
     @Serial
     private static final long serialVersionUID = -5943787044496569074L;
