@@ -13,38 +13,38 @@ import lombok.Getter;
 public enum ChatServiceType {
 
     /**
-     * OpenAI Chat服务
+     * OpenAI服务
      */
     OpenAi("OpenAI", "openai"),
 
     /**
-     * Ollama Chat服务
+     * Ollama服务
      */
     Ollama("Ollama", "ollama"),
 
     /**
-     * ZhiPuAi Chat服务
+     * ZhiPuAi服务
      */
     ZhiPuAi("智谱AI", "zhipu"),
 
     /**
-     * Moonshot Chat服务
+     * Moonshot服务
      */
     Moonshot("月之暗面", "moonshot"),
 
     /**
-     * MistralAi Chat服务
+     * MistralAi服务
      */
     MistralAi("MistralAI", "mistralai"),
 
     /**
-     * QianFan Chat服务
+     * QianFan服务
      */
     QianFan("千帆AI", "qianfan"),
 
 
     /**
-     * MiniMax Chat服务
+     * MiniMax服务
      */
     MiniMax("MiniMax", "minimax");
 
