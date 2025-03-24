@@ -15,17 +15,17 @@ public enum ImageServiceType {
     /**
      * OpenAI服务
      */
-    OpenAi("OpenAI", "openai"),
+    OpenAI("OpenAI", "openai"),
 
     /**
-     * AzureOpenAi服务
+     * AzureOpenAI服务
      */
-    AzureOpenAi("AzureOpenAi", "azureopenai"),
+    AzureOpenAI("AzureOpenAI", "azureopenai"),
 
     /**
      * ZhiPuAi服务
      */
-    ZhiPuAi("智谱AI", "zhipu"),
+    ZhiPuAI("智谱AI", "zhipu"),
 
     /**
      * QianFan服务
